@@ -33,7 +33,9 @@ jobs:
             command -v ffmpeg || brew install ffmpeg
           fi
       - name: Install
-        run: pip install -e ".[test]"
+        run: |
+          pip install --require-hashes -r .github/requirements/test.txt
+          pip install --no-deps -e .
       - name: Tests
         run: pytest -q
       - name: Compile the AppleScript and JavaScript files

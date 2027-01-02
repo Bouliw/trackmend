@@ -239,7 +239,7 @@ def title_qualifiers(title: str) -> Set[str]:
 
 
 _FILLER = {"at", "in", "from", "on", "for", "the", "a", "an", "version", "session", "sessions", "show",
-           "concert", "recorded", "performance", "with", "de", "du", "en", "au", "a", "la", "le", "les",
+           "concert", "recorded", "performance", "with", "de", "du", "en", "au", "la", "le", "les",
            "and", "full", "band", "studio", "official", "edition"}
 _VERSION_LEAD = re.compile(r"^(?:recorded\s+)?(?:live|session|sessions|acoustic|unplugged)\s+"
                            r"(?:at|in|from|on|for|@|\u00e0|au|en|aus|im)\b")

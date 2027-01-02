@@ -40,3 +40,9 @@ trackmend = ["osa/*.applescript", "osa/*.js"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+# Bugs, not style: syntax errors, undefined names, dead imports and the traps flake8-bugbear knows.
+[tool.ruff.lint]
+select = ["E9", "F", "B"]
+# Left out: B007 and B023 (loop variables and closures, all used on the spot here), B904 (raise ... from), B905 (zip strict=).
+ignore = ["B007", "B023", "B904", "B905"]
